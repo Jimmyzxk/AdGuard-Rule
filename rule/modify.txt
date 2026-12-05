@@ -1,4 +1,4 @@
-# Update time: 2026-12-05 14:11:12
+# Update time: 2026-12-06 03:54:30
 # Repo URL: AdGuard、AdGuardHome广告过滤规则合并/去重
 
 ###################################   合并/去重自以下规则   ####################################
@@ -752,7 +752,6 @@ www.youdao.com###doc2
 ||super1.kdnet.net/?c=ad
 www.oschina.net###btnDownloadApp
 wenku.baidu.com##.new-icon-small
-<!doctype html><html lang="zh-hans-CN" class="notranslate translated-ltr" translate="no"><head><title>GitLink | 新一代开源创新服务平台</title><meta charset="utf-8"><meta name="Keywords" content="GitLink, git, 开源, 代码托管, 项目管理, 版本控制, 代码分享, 项目协作, 协同开发平台"><meta name="description" content="GitLink 是一个新一代的开源创新服务平台，提供分布式协作开发、流水线运维、代码分析等功能，基于 Git 打造分布式代码托管环境。"><meta property="og:title" content="GitLink | 确实开源"/><meta property="og:type" content="website"/><meta property="og:url" content="https://gitlink.org.cn/"/><meta property="og:image" content="https://www.gitlink.org.cn/images/logo.png"/><meta property="og:image:alt" content="GitLink | 确实开源"/><meta property="og:site_name" content="GitLink"/><meta property="og:description" content="GitLink 是一个新一代的开源创新服务平台，提供分布式协作开发、流水线运维、代码分析等功能，基于 Git 打造分布式代码托管环境。"/><meta name="hostname" content="gitlink.org.cn"><meta name="keyboard-shortcuts-preference" content="all"><meta name="expected-hostname" content="gitlink.org.cn"><meta name="go-import" content="gitlink.org.cn git https://gitlink.org.cn"><meta name="octolytics-dimension-user_login" content="GitLink"><meta name="octolytics-dimension-repository_nwo" content="GitLink"><meta name="octolytics-dimension-repository_network_root_nwo" content="GitLink"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="referrer" content="always"><meta name="google-site-verification" content="rGWc47_e6dmJlLtT6ngl3WSiXMsY8FCcll2dbdlNHm0"/><meta name="viewport" content=""><link rel="canonical" href="https://gitlink.org.cn" data-turbo-transient=""><link rel="fluid-icon" href="https://www.gitlink.org.cn/images/logo.png" title="GitLink"><link rel="manifest" href="/build//manifest.json"><link rel="stylesheet" href="/build/css/alex/alex.all.global.min.css"><link rel="stylesheet" href="/build/css/iconfont.css"><link rel="stylesheet" href="/build/css/iconfont-color/iconfont.css"><link rel="stylesheet" href="/build/css/new-color/iconfont.css"><link rel="stylesheet" href="/build/css/editormd.min.css"><link rel="stylesheet" href="/build/css/gitlink.min.css"><link href="/build/static/css/main.2d15e8e6.chunk.css" rel="stylesheet"></head><body><div id="md_div" style="display:none"></div><div id="root" class="page -layout-v -fit widthunit"></div><div id="picture_display" style="display:none"></div><script src="https://gw.alipayobjects.com/os/lib/react/16.14.0/umd/react.production.min.js"></script><script src="https://gw.alipayobjects.com/os/lib/react-dom/16.14.0/umd/react-dom.production.min.js"></script><script src="/build/js/jquery-1.8.3.min.js"></script><script src="/build/js/js_min_all.js"></script><script src="/build/js/codemirror/codemirror.js"></script><script src="/build/js/editormd/editormd.min.js"></script><script src="/build/js/codemirror/merge/merge.js"></script><script src="/build/js/alex/moment.js"></script><script src="https://gw.alipayobjects.com/os/lib/alipay/alex/2.0.19/bundle/alex.all.global.min.js"></script><script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script><script src="/build/js/editormd/mermaid.min.js"></script><script src="/build/./static/js/runtime~main.20d032d4.js"></script><script src="/build/./static/js/main.9fbdcccc.chunk.js"></script><script>var _hmt=_hmt||[];!function(){var t=document.createElement("script");t.src="https://hm.baidu.com/hm.js?7e2def1fe918f15f9f1c5c061f69b256";var e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(t,e)}(),window.onload=function(){$(".newContainer").delegate("a.anchors","click",(function(){let t=$(this).offset().top-180;return $("html,body").animate({scrollTop:t},10),window.location.hash=$(this).attr("name"),!1}))}</script></body></html>
 ||com/adimg
 ||gushiwen.cn/getTicket.aspx^$xhr
 *.pop.js^$script
@@ -1774,14 +1773,6 @@ baike.baidu.com##.squareAni.square.super-layer-promote
 */178acg/
 */adz.js|
 *.ppunion.
-::1		localhost
-ff02::1		ip6-allnodes
-ff00::0		ip6-mcastprefix
-ff02::2		ip6-allrouters
-fe00::0		ip6-localnet
-ff02::3		ip6-allhosts
-::1		ip6-localhost ip6-loopback
-# 
 btsow.*##a[href^="https://tellme.pw/go/jav"]
 cctv.com###bgAd_div
 ||ssports.iqiyi.com/app/$media,object-subrequest
@@ -7883,6 +7874,15 @@ waikeung.info##[height="60"]
 www.xbiquge.com,www.xbquge.com,www.biquge.tw,biquge.com.tw##.con_ad,[width="960"][height="90"],.dahengfu,[src^="http://img.xa9t.com/html/click/"],[src^="http://img.fd7c.com/html/click/"]
 h5galgame.com##IMG[src^="http://up.h5gal.cc/data/attachment/portal/201"]
 vzhuan.cn###box
+::1		localhost
+ff02::1		ip6-allnodes
+ff00::0		ip6-mcastprefix
+ff02::2		ip6-allrouters
+fe00::0		ip6-localnet
+ff02::3		ip6-allhosts
+::1		ip6-localhost ip6-loopback
+# 
+::1  localhost
 |api.zhihu.com/fringe/ad
 |api.zhihu.com/ad-style-service/request
 ||api.zhihu.com/appview/api/v4/answers/*/recommendations*hb_answer_ad=0
@@ -7891,7 +7891,7 @@ vzhuan.cn###box
 ||api.zhihu.com/moments*$replace=/\"adjson\"/\"adnull\"/s
 ||api.zhihu.com/people/self$replace=/\"vip_info\"/\"null_vip\"/s
 @@||www.zhihu.com/api/v4/search_v3*
-::1  localhost
+<!doctype html><html lang="zh-hans-CN" class="notranslate translated-ltr" translate="no"><head><title>GitLink | 新一代开源创新服务平台</title><meta charset="utf-8"><meta name="Keywords" content="GitLink, git, 开源, 代码托管, 项目管理, 版本控制, 代码分享, 项目协作, 协同开发平台"><meta name="description" content="GitLink 是一个新一代的开源创新服务平台，提供分布式协作开发、流水线运维、代码分析等功能，基于 Git 打造分布式代码托管环境。"><meta property="og:title" content="GitLink | 确实开源"/><meta property="og:type" content="website"/><meta property="og:url" content="https://gitlink.org.cn/"/><meta property="og:image" content="https://www.gitlink.org.cn/images/logo.png"/><meta property="og:image:alt" content="GitLink | 确实开源"/><meta property="og:site_name" content="GitLink"/><meta property="og:description" content="GitLink 是一个新一代的开源创新服务平台，提供分布式协作开发、流水线运维、代码分析等功能，基于 Git 打造分布式代码托管环境。"/><meta name="hostname" content="gitlink.org.cn"><meta name="keyboard-shortcuts-preference" content="all"><meta name="expected-hostname" content="gitlink.org.cn"><meta name="go-import" content="gitlink.org.cn git https://gitlink.org.cn"><meta name="octolytics-dimension-user_login" content="GitLink"><meta name="octolytics-dimension-repository_nwo" content="GitLink"><meta name="octolytics-dimension-repository_network_root_nwo" content="GitLink"><meta name="theme-color" content="#000000"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="referrer" content="always"><meta name="google-site-verification" content="rGWc47_e6dmJlLtT6ngl3WSiXMsY8FCcll2dbdlNHm0"/><meta name="viewport" content=""><link rel="canonical" href="https://gitlink.org.cn" data-turbo-transient=""><link rel="fluid-icon" href="https://www.gitlink.org.cn/images/logo.png" title="GitLink"><link rel="manifest" href="/build//manifest.json"><link rel="stylesheet" href="/build/css/alex/alex.all.global.min.css"><link rel="stylesheet" href="/build/css/iconfont.css"><link rel="stylesheet" href="/build/css/iconfont-color/iconfont.css"><link rel="stylesheet" href="/build/css/new-color/iconfont.css"><link rel="stylesheet" href="/build/css/editormd.min.css"><link rel="stylesheet" href="/build/css/gitlink.min.css"><link href="/build/static/css/main.2d15e8e6.chunk.css" rel="stylesheet"></head><body><div id="md_div" style="display:none"></div><div id="root" class="page -layout-v -fit widthunit"></div><div id="picture_display" style="display:none"></div><script src="https://gw.alipayobjects.com/os/lib/react/16.14.0/umd/react.production.min.js"></script><script src="https://gw.alipayobjects.com/os/lib/react-dom/16.14.0/umd/react-dom.production.min.js"></script><script src="/build/js/jquery-1.8.3.min.js"></script><script src="/build/js/js_min_all.js"></script><script src="/build/js/codemirror/codemirror.js"></script><script src="/build/js/editormd/editormd.min.js"></script><script src="/build/js/codemirror/merge/merge.js"></script><script src="/build/js/alex/moment.js"></script><script src="https://gw.alipayobjects.com/os/lib/alipay/alex/2.0.19/bundle/alex.all.global.min.js"></script><script src="https://res.wx.qq.com/open/js/jweixin-1.6.0.js"></script><script src="/build/js/editormd/mermaid.min.js"></script><script src="/build/./static/js/runtime~main.20d032d4.js"></script><script src="/build/./static/js/main.9fbdcccc.chunk.js"></script><script>var _hmt=_hmt||[];!function(){var t=document.createElement("script");t.src="https://hm.baidu.com/hm.js?7e2def1fe918f15f9f1c5c061f69b256";var e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(t,e)}(),window.onload=function(){$(".newContainer").delegate("a.anchors","click",(function(){let t=$(this).offset().top-180;return $("html,body").animate({scrollTop:t},10),window.location.hash=$(this).attr("name"),!1}))}</script></body></html>
 ||pub-77106c9273be4f3fbec6b6d6c3c51b7f.r2.dev^$all
 /^https:\/\/hotels-\d{6}\.eu\//$doc,to=eu|~booking.com
 ||tronlink.com.co^$all
@@ -11007,6 +11007,7 @@ ziperto.com,installcracks.com,maliksofts.com,crackpropc.com,ayeshapc.com,trycrac
 ||adobecloud5xpo.yolasite.com^$all
 ||giamcannhatban.com^$all
 ||04tips.com^$all
+||e621.bet^$all
 /^https:\/\/ee(?:-[a-z]{5,}){1,2}\.firebaseapp\.com\//$doc,to=firebaseapp.com|~ee.co.uk
 ||keepo.io/loginatt/$all
 ||cookienode-whatsapp.com^$doc
@@ -20306,7 +20307,6 @@ autobild.es##.ad-sticky-catfish
 onedio.com##div[class^="sm:"] > div.bg-white:has(> div > div#mansetAlti-container)
 m.trackingmore.com##div[style="margin-top:27px;height: 67px;"]
 unsplash.com##div[data-test="search-photos-route"] div[style^="--column-gutter:"] > div[class] > figure + div:has(> div + footer)
-routinehub.co##.rh-ad-slot
 thelayoff.com##body.anchoradtop > #navbar:style(top: 0 !important;)
 po-kaki-to.com###supplementary
 ||thetv.jp/js/common/kjbox-unit-loader_*.js
@@ -22599,7 +22599,6 @@ athomedaily.com,atworkdaily.com##div[class="mobile-only"]
 gpfans.com##div[id^="adverinsert"]
 tweaktown.com###content-right:style(padding: 0px !important;)
 mobile.linuxtoday.com###article-body > #ic_imu-1
-goal.com##.fco-sticky-wrapper__space-placeholder
 @@||motherless.xxx/scripts/mobile^
 @@||api.bufferapp.com/*/service/
 ||mobj.space/api/openOffer?asid=
@@ -23014,7 +23013,6 @@ medicalnewstoday.com##aside[data-testid="mobile-leaderboard"]
 manetatsu.com,s.response.jp,gamespark.jp,s.inside-games.jp##.aside-box-ad
 1000mg.jp##.sp_head_box > div#text-108
 @@||cnet2.cbsistatic.com/fly/*/bundles/cnetmpxpdk/
-kinmaweb.jp###overay-spbana
 i-pclub.com##center > .zoon:has(> div#trip)
 kaluga-poisk.ru##.col-md-12 > div[style^="min-height:"]
 uspms.it###tca-sticky
@@ -23350,7 +23348,6 @@ worldfn.net###bzrs1_1
 ##div[class^="PrimisMidArticleAdUnit_mobile_"]
 doujin-eromanga.com###sp_header
 baseballchannel.jp###sp-ad
-||amazon-adsystem.com/widgets/$important,domain=dqname.jp
 fapnow.*##.block-video + div[align="center"]
 meiwasuisan.com##body > .toTheEdge:has(> div[id^="im-"]:only-child)
 azstxs-lejyoner-info.cdn.ampproject.org,vxjbdagjdec-eviewporn-com.cdn.ampproject.org,upslut.com,gonzales-upslut-com.cdn.ampproject.org##a[href^="tel://"]
@@ -25334,7 +25331,6 @@ m.haberler.com###reklam_1
 1geki.jp##.ad_sp_top_banner
 timesofisrael.com##.StickyBanner__parent
 subito.it##div[data-google-interstitial] > div[style^="min-height:150px;"]
-troypoint.com##.tp-vpn-banner
 fxstreet-id.com,fxstreet.*##.fxs_bgHeader:style(top: 0 !important;)
 walesonline.co.uk##div[class^="TopSlotContainer_top-slot-container__"]
 muzofond.fm##div[style="min-height: 460px"]
@@ -32531,6 +32527,7 @@ namemc.com##[style="min-height: 238px"]
 audi-sport.net##div[data-widget-key="forum_home_sidebar_top_ads"]
 kat.*,kickass.*,kickass2.*,kickasstorrents.*,kat2.*,kattracker.*,thekat.*,thekickass.*,kickassz.*,kickasstorrents2.*,topkickass.*,kickassgo.*,kkickass.*,kkat.*,kickasst.*,kick4ss.*,katbay.*,kickasshydra.*,kickasskat.*,kickassbay.*,torrentkat.*,kickassuk.*,torrentskickass.*,kickasspk.*,kickasstrusty.*,katkickass.*,kickassindia.*,kickass-usa.*,kickassaustralia.*,kickassdb.*,kathydra.*,kickassminds.*,katkickass.*,kickassunlocked.*,kickassmovies.*,kickassfull.*,bigkickass.*,kickasstracker.*,katfreak.*,kickasstracker.*,katfreak.*,kickasshydra.*,katbay.*,kickasst.*,kkickass.*,kattracker.*,topkickass.*,thekat.*,kat.*,kat2.*,kick4ss.*,kickass.*,kickass2.*,kickasstorrents.*,kat.fun,kat2.app,kat2.space,kat2.website,kat2.xyz,kick4ss.net,kickass.cd,kickass.earth,kickass.id,kickass.kim,kickass.love,kickass.name,kickass.one,kickass.vc,kickass.ws,kickass2.app,kickass2.fun,kickass2.mobi,kickass2.online,kickass2.space,kickass2.top,kickass2.website,kickass2.xyz,kickassgo.com,kickasstorrent.cr,kickasstorrents.fun,kickasstorrents.icu,kickasstorrents.mobi,kickasstorrents.to,kickassz.com,kkat.net,thekat.cc,topkickass.org,kattracker.com#?#.tabsSeparator ~ div[id]:has(> div button:contains(Protect))
 vidnest.fun,vidnest.live,vidnest.io,pornhoarder.io###adb-overlay
+kinmaweb.jp###overay-spbana
 index.hr,thingiverse.com,programme-tv.net#%#//scriptlet('set-constant', 'as_retry', '0')
 @@||yt.upshrink.com/adex.js
 ###adhead
@@ -57585,6 +57582,7 @@ lavorincasa.it###wrapper-sider-02
 ##.ad_middle
 ||akmxts.com^$popup
 ||bbcwebhosting.com^$popup
+fareeqx.com,olympustaff.com#%#//scriptlet('prevent-window-open', '_blank')
 fragrantica.com,fragrantica.ru##.text-center.cell > div[style^="clear: both; width: 100%; text-align: left; padding:"] + div > sup
 yardbarker.com##.yb-card-ad
 @@||api.sayweee.net/$stealth=3p-auth,domain=weee.com
@@ -63934,6 +63932,7 @@ crypto.news###cn-header-placeholder
 ###top-ad
 pornwhite.com#%#//scriptlet("abort-on-property-read", "customScript")
 ||instreamvideo.ru^$third-party
+goal.com##.fco-sticky-wrapper__space-placeholder
 justporn.com##.grid-temp > li:has(> div > span.ad-label)
 krcrtv.com##div[class*="DisplayAd_"]
 kwik.si#@#.adSense
@@ -65008,7 +65007,6 @@ pixroute.com#%#//scriptlet("set-constant", "proclayer", "noopFunc")
 /300x250.$image
 publicflashing.me##div.hentry
 xamvn.beauty,xamvn.*##.float-ck-center-lt
-facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#(()=>{const e="SPONSORED",t="SponsoredData",r="AdsSideFeedUnit",n=["sponsored_data","th_dat_spo","qrz_ctx_seg","pso_tad_rens"],o="MarketplaceFeedAdStory",a=new WeakMap,i=[e,t,r,...n],s=[t,o,...n],p=window.String.prototype.split,l=window.String.prototype.trim,c=new WeakMap,d=new WeakMap,y=new WeakSet,f=(e,t,r=Proxy)=>{const n=d.get(e)??Reflect.apply(window.Function.prototype.toString,e,[]),o=new r(e,t);return c.set(o,c.get(e)??e),d.set(o,n),o},u=(e,t)=>e?.length>300&&t.some(t=>e?.includes?.(t)),w=e=>u(e,i),h=e=>Boolean(e?.startsWith?.("{")&&e?.endsWith?.("}")||e?.startsWith?.("[")&&e?.endsWith?.("]")),g=e=>h(e)&&w(e),m=e=>{try{e.JSON.parse=f(e.JSON.parse,$,e.Proxy),e.String.prototype.split=f(e.String.prototype.split,re,e.Proxy),e.String=f(e.String,oe,e.Proxy),e.String.prototype.constructor=e.String,e.Function.prototype.call=f(e.Function.prototype.call,ge,e.Proxy),e.Function.prototype.toString=f(e.Function.prototype.toString,_e,e.Proxy)}catch(e){}},_=e=>Boolean(e instanceof HTMLIFrameElement&&(""===e.src||e?.src?.startsWith("about:blank"))&&e.contentWindow),b=new Set(["append","prepend","before","after","insertNode","replaceWith","replaceChild","replaceChildren"]),{apply:S}={apply(e,t,r){const n=Reflect.apply(e,t,r);try{_(n)?m(n.contentWindow):b.has(e.name)&&r.forEach(e=>{_(e)&&m(e.contentWindow)})}catch(e){}return n}},A={apply:S};window.Node.prototype.appendChild=f(window.Node.prototype.appendChild,A),window.Node.prototype.insertBefore=f(window.Node.prototype.insertBefore,A),window.Node.prototype.replaceChild=f(window.Node.prototype.replaceChild,A),window.Element.prototype.append=f(window.Element.prototype.append,A),window.Element.prototype.prepend=f(window.Element.prototype.prepend,A),window.Element.prototype.replaceChildren=f(window.Element.prototype.replaceChildren,A),window.Element.prototype.replaceWith=f(window.Element.prototype.replaceWith,A),window.Element.prototype.before=f(window.Element.prototype.before,A),window.Element.prototype.after=f(window.Element.prototype.after,A),window.Element.prototype.insertAdjacentElement=f(window.Element.prototype.insertAdjacentElement,A),window.Range.prototype.insertNode=f(window.Range.prototype.insertNode,A),window.CharacterData.prototype.replaceWith=f(window.CharacterData.prototype.replaceWith,A);const x=["item_collection","ads"],E=["auxColumnUnits","sdieFede","gutterPanes","sideFeed"],v=e=>e?.__typename===r||x.some(t=>{const r=e?.[t]?.nodes;return Array.isArray(r)&&r.some(e=>e?.sponsored_data?.ad_id)}),O=e=>Boolean(e)&&(Object.values(e).some(e=>e?.__typename===t)||n.some(t=>{const r=e[t];return r&&"object"==typeof r&&!Array.isArray(r)&&[r.ad_id,r.lbl_adv_iden].some(e=>"string"==typeof e&&e.length>0)})),j=(e,t)=>{if(!e||"object"!=typeof e||Array.isArray(e))return!1;const r=Object.keys(e);return r.length===t.length&&t.every(e=>r.includes(e))},B=e=>j(e,["node"])&&j(e.node,["s"])&&j(e.node.s,["__typename"])&&e.node.s.__typename===t,k=new Set(["h4","r2","b3","d2","x5","g8","c7","c7k","k2vq"]),N=["p","z9","k4","w7","q8","n3","v6","j5","t8","m6",...k],P=/^[a-z]\d[a-z]{0,3}$/,W=["data","edges","require","extensions","__bbox"],q=e=>{const t=Array.isArray(e)&&1===e.length?e[0]:e;if(!t||"object"!=typeof t||Array.isArray(t))return!1;let r=N.find(e=>"string"==typeof t[e]);if(void 0===r){if(!Array.isArray(t.edges)||!Array.isArray(t.require))return!1;const e=Object.keys(t).filter(e=>!W.includes(e));if(1!==e.length||!P.test(e[0])||"string"!=typeof t[e[0]])return!1;r=e[0]}const n=["data","edges","require",r];if(Object.hasOwn(t,"extensions")){if(!(j(t.extensions,[])||j(t.extensions,["is_final"])&&!0===t.extensions.is_final))return!1;n.push("extensions")}if(Object.hasOwn(t,"__bbox")){if(!k.has(r)&&N.includes(r)||!j(t.extensions,["is_final"])||!0!==t.extensions.is_final||(o=t.__bbox,!(j(o,["result"])&&j(o.result,["data"])&&j(o.result.data,["node"])&&j(o.result.data.node,["s","th_dat_spo"])&&j(o.result.data.node.s,["__typename"])&&"CometStorySponsoredLabelStrategy"===o.result.data.node.s.__typename&&j(o.result.data.node.th_dat_spo,["s"])&&1===o.result.data.node.th_dat_spo.s)))return!1;n.push("__bbox")}var o;return j(t,n)&&B(t.data)&&Array.isArray(t.edges)&&1===t.edges.length&&B(t.edges[0])&&Array.isArray(t.require)&&1===t.require.length&&B(t.require[0])},F=(e,t,r,n)=>{if(!e||"object"!=typeof e||r<0)return!1;let o=!1;if(Array.isArray(e.nodes)){const t=e.nodes.filter(e=>!v(e));e.nodes.length-t.length>0&&(e.nodes=t,o=!0)}return Object.entries(e).forEach(([e,a])=>{o=F(a,`${t}.${e}`,r-1,n)||o}),o},R=(e,t=10)=>{const r=e?.data?.viewer,n=r??e?.[3]?.[1]?.__bbox?.result?.data?.viewer;if(!n)return!1;return F(n,r?"data.viewer":"item[3][1].__bbox.result.data.viewer",t,e)},C=(t,r=10,n=new WeakMap)=>{if(!t||"object"!=typeof t||r<0)return!1;const o=n.get(t);if(void 0!==o&&o>=r)return!1;if(n.set(t,r),q(t))return!1;let a=((t,r)=>{if(!t||"object"!=typeof t)return!1;let n=!1;try{if(r){Array.isArray(t.require?.[0]?.[3]?.[0]?.__bbox?.require)&&t.require[0][3][0].__bbox.require.forEach(t=>{t[3]?.[1]?.__bbox?.result?.data?.category===e&&(delete t[3][1].__bbox.result.data.node,n=!0),O(t[3]?.[1]?.__bbox?.result?.data?.node)&&(delete t[3][1].__bbox.result.data.node,n=!0),n=R(t)||n});const r=t.data?.viewer;if((E.some(e=>Array.isArray(r?.[e]?.nodes))||r&&"object"==typeof r&&Object.values(r).some(e=>Array.isArray(e?.nodes)&&e.nodes.some(v)))&&(n=R(t)||n),Array.isArray(t.data?.viewer?.news_feed?.edges)){const r=t.data.viewer.news_feed.edges.length;t.data.viewer.news_feed.edges=t.data.viewer.news_feed.edges.filter(t=>!O(t.node)&&t.category!==e),n=n||t.data.viewer.news_feed.edges.length!==r}O(t.data?.node)&&(delete t.data.node,n=!0),t.data?.category===e&&(delete t.data.node,n=!0)}}catch(e){}return n})(t,!0);return 0===r||Object.values(t).forEach(e=>{a=C(e,r-1,n)||a}),a},J=(e,t)=>{try{const r="string"==typeof t;if(r&&!w(t))return e;if(q(e))return e;if(!r&&!w(JSON.stringify(e)))return e;C(e)&&e&&"object"==typeof e&&y.add(e)}catch(e){}return e},{apply:M}={apply(e,t,r){ee();const n=Reflect.apply(e,t,r);return J(n,r[0])}},$={apply:M};window.JSON.parse=f(window.JSON.parse,$);const z=new WeakMap,D=(e,t,r,n,o)=>{if(!e||"object"!=typeof e&&"function"!=typeof e)return;let i=z.get(e);i||(i=[...t],Object.keys(e).forEach(t=>{const r=Object.getOwnPropertyDescriptor(e,t)?.value;!i.includes(t)&&("function"==typeof r||null!==r&&"object"==typeof r)&&n(e,r,t)&&i.push(t)}),z.set(e,i));let s=a.get(e);if(!i.some(t=>"function"==typeof e[t]&&!c.has(e[t])&&(s?.get(t)??0)<10))return;s||(s=new Map,a.set(e,s));const p=new Map;[[o,z.get(o)],[e,i]].forEach(([e,t])=>{t?.forEach(t=>{const r=e[t];"function"==typeof r&&c.has(r)&&p.set(c.get(r),r)})}),i.forEach(t=>{const n=e[t],o=s.get(t)??0;if("function"!=typeof n||c.has(n)||o>=10)return;s.set(t,o+1);let a=p.get(n);if(!a){const{apply:e}={apply(e,t,n){const o=Reflect.apply(e,t,n);return r?J(o,n[0]):J(o)}};a=f(n,{apply:e}),p.set(n,a)}e[t]=a})},L=["parse","parseText","readText","fromText","fromSource","fromChunk","fromBlock","fromSlice","fromPiece","fromSection","fromSegment","fromExcerpt","fromFragment","fromScrap","fromSliver","fromMorsel","fromCrumb","fromSpeck","fromShard"],T=["ghlParseServerJSPayload","readBootPayload","decodeBootScript","hydrateBootData","inflateBootPayload","expandBootPayload","unpackBootPayload","openBootPayload","loadBootPayload","readBootState","readBootRecord","readBootEntry","takeBootFrame","grabBootSlice","pullBootChunk","peelBootLayer","skimBootBatch","siftBootBundle","sortBootBin"],H=/^from[A-Z]/,U=(e,t,r)=>{z.get(t)?.forEach(n=>{const o=t[n];null===o||"object"!=typeof o||Array.isArray(o)||(D(o,[],!1,()=>!0,e),r>1&&U(e,o,r-1))})},G=[[["json5"],e=>D(e,L,!0,(e,t,r)=>t===e.parse||t===c.get(e.parse)||"function"==typeof t&&H.test(r))],[["GHLServerJSParse"],e=>{D(e,T,!1,()=>!0),U(e,e,3)}]],I=e=>{Array.isArray(e)&&G.forEach(t=>{e.some(e=>e?.[1]===t[1])||e.push(t)})};let Z=null,K=!1,Q=!1;const V=new Map,X=G.map(([[e],t])=>r=>{V.set(e,r),t(r)}),Y=()=>{if(!K&&"function"==typeof window.require){K=!0;const e=window.require("ifRequired");"function"==typeof e&&(Z=e)}return Z},ee=()=>{if(!Q)try{for(let e=0;e<G.length;e+=1){const[[t],r]=G[e],n=V.get(t);if(void 0===n){if(null===Y())return;Z(t,X[e])}else r(n)}}catch(e){Q=!0}},{apply:te}={apply(e,t,r){let n;ee();try{if(h(t),g(t)){const e=JSON.parse(t);y.has(e)&&(n=JSON.stringify(e))}}catch(e){}return Reflect.apply(e,n??t,r)}},re={apply:te};window.String.prototype.split=f(window.String.prototype.split,re),window.String.prototype.substring=f(window.String.prototype.substring,re);const{apply:ne}={apply(e,t,r){ee();const n=Reflect.apply(e,t,r);try{if(g(n)){const e=JSON.parse(n);if(y.has(e)){return JSON.stringify(e)}}}catch(e){}return n}},oe={apply:ne};window.String=f(window.String,oe),window.String.prototype.constructor=window.String;const ae=new Map,ie=/^[\t\r\n \v\f\u00a0\u1680\u2000-\u200b\u2028\u2029\u202f\u205f\u3000\ufeff]*[\v\f\u00a0\u1680\u2000-\u200b\u2028\u2029\u202f\u205f\u3000\ufeff][\t\r\n ]*/,se=/^(?:[\t\r\n ]*(?:\/\/[^\r\n]*(?:\r\n?|\n)|\/\*[\s\S]*?\*\/))+/,pe=/"(?:[^"\\]|\\[\s\S])*"|((?:(?:\/\*[\s\S]*?\*\/|\/\/[^\r\n]*(?:\r\n?|\n|$))[\t\r\n ]*)+)/g,le=/^[\t\r\n ]*(?:\[[\t\r\n ]*)?\{[\t\r\n ]*"(?:[^"\\]|\\.)*"[\t\r\n ]*:/,ce=/^[\t\r\n ]*(?:\[[\t\r\n ]*)?\{[\t\r\n ]*"(?:[^"\\]|\\.)*"[\t\r\n ]*:[\t\r\n ]*(?:"(?:[^"\\]|\\.)*"|[[{]|true|false|null|-?[\d.eE+-]+)/,de=/^[\t\r\n ]*(?:\[[\t\r\n ]*)?\{[\t\r\n ]*"(?:[^"\\]|\\.)*"[\t\r\n ]*:[\t\r\n ]*(?:"(?:[^"\\]|\\.)*"|[[{]|true|false|null|-?[\d.eE+-]+)[\t\r\n ]*(?:"(?:[^"\\]|\\.)*"[\t\r\n ]*:|[,[{\]}])/,ye=e=>{const t=ae.get(e);if(void 0!==t)return t;let r=e;try{const t=w(e);let n,o="";do{const t=e.slice(o.length);n=t.match(ie)?.[0]||t.match(se)?.[0]||"",o+=n}while(""!==n);const a=e.slice(o.length);let i=a,s="";if(t&&(/\*\/[\t\r\n ]*$/.test(a)||/(?:\r\n?|\n)[\t ]*\/\/[^\r\n]*(?:[\r\n][\t ]*)*$/.test(a)))for(const e of a.matchAll(pe))if(e[1]&&e.index+e[0].length===a.length){const t=a.slice(0,e.index).search(/[\t\r\n ]*$/);i=a.slice(0,t),s=a.slice(t);break}const p=Reflect.apply(l,i,[]);if(h(p)&&t){const e=p.slice(1).match(se)?.[0]??"";let t=""===e?i:i.replace(e,"");const n=t.match(le)?.[0]??"",a=""===n?"":t.slice(n.length).match(se)?.[0]??"";""!==a&&(t=n+t.slice(n.length+a.length));const l=t.match(ce)?.[0]??"",c=""===l?"":t.slice(l.length).match(se)?.[0]??"";""!==c&&(t=l+" "+t.slice(l.length+c.length));const d=t.match(de)?.[0]??"",f=""===d?"":t.slice(d.length).match(se)?.[0]??"";""!==f&&(t=d+" "+t.slice(d.length+f.length));let u="";if(t.includes("/*")||t.includes("//"))for(const e of t.matchAll(pe))if(e[1]&&/^[\]}][\t\r\n ]*$/.test(t.slice(e.index+e[0].length))){u=e[1],t=t.slice(0,e.index)+" "+t.slice(e.index+u.length);break}const w=JSON.parse(t);if(y.has(w)){let t=JSON.stringify(w);""!==f&&(t=t.replace(de,e=>e+f)),""!==c&&(t=t.replace(ce,e=>e+c)),""!==a&&(t=t.replace(le,e=>e+a)),""!==u&&(t=t.slice(0,-1)+u+t.slice(-1)),r=o+t[0]+e+t.slice(1)+s}}}catch(e){}return((e,t)=>{if(ae.size>=2){const e=ae.keys().next().value;ae.delete(e)}return ae.set(e,t),t})(e,r)},{apply:fe}={apply(e,t,r){let n=t;try{"string"==typeof t&&t.length>300&&(n=ye(t))}catch(e){}return Reflect.apply(e,n,r)}},ue={apply:fe};window.String.prototype.charAt=f(window.String.prototype.charAt,ue);const we=e=>{const t=e?.data?.viewer?.marketplace_feed_stories;if(!Array.isArray(t?.edges))return!1;const r=t.edges.filter(e=>!(e=>{const t=e?.__typename;return"string"==typeof t&&t.includes(o)})(e?.node));return r.length!==t.edges.length&&(t.edges=r,!0)},{apply:he}={apply(e,t,r){const n=r[2]?.[0];if(u(n,s))try{const e=(e=>{let t=!1;const r=Reflect.apply(p,e,[/\r?\n|\r/]).map(e=>{if(""===e.trim())return e;let r;try{r=JSON.parse(e)}catch{return e}const n=y.has(r),o=we(r);return n||o?(t=!0,JSON.stringify(r)):e});return t?r.join("\r\n"):e})(n);if(e!==n){const t=r[2].slice();t[0]=e,r[2]=t}}catch(e){}return Reflect.apply(e,t,r)}},ge={apply:he};window.Function.prototype.call=f(window.Function.prototype.call,ge);const{apply:me}={apply:(e,t,r)=>d.has(t)?d.get(t):Reflect.apply(e,t,r)},_e={apply:me};window.Function.prototype.toString=f(window.Function.prototype.toString,_e),(()=>{const e=window.__rl_stub;if("function"==typeof window.requireLazy&&!Array.isArray(e))return void G.forEach(([e,t])=>{window.requireLazy(e,t)});let t=Array.isArray(e)?e:[];I(t);try{Object.defineProperty(window,"__rl_stub",{configurable:!0,enumerable:!0,get:()=>t,set(e){t=e,I(e)}})}catch(e){window.__rl_stub=t}})()})();
 dyktanda.pl##footer + aside[class="modal-container modal-container-loaded"]#modal
 .pw/ads/$~xmlhttprequest
 ||city-ads.de^$third-party
@@ -65068,7 +65066,6 @@ koty.pl,psy.pl#?#main > section[class^="sc-"] > div:not([class]):has(> h2 ~ div[
 @@||adswizz.com/adswizz/js/SynchroClient*.js$script,third-party,domain=jjazz.net|lamusica.com
 foxhq.com#%#//scriptlet('prevent-addEventListener', 'load', 'crakPopInParams')
 ||xvideos.es/zoneload/
-$script,third-party,denyallow=tvableon.me|mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|jwplayer.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com|ko-fi.com|wsimg.com|sharethis.com|utteranc.es|cloudflareinsights.com|tailwindcss.com|capo6play.com|jpg5.su|jpg6.su|tolstoycomments.com|code.iconify.design|alicdn.com|addtoany.com|waust.at|highcharts.com|workers.dev,_____,domain=5mio.org|furry34.com|animeidhentai.com|nhplayer.com|anime-odcinki.pl|multishows.top|flixcdn.cyou|moviesapi.to|willowmovies.com|fireflix.pages.dev|pornxbit.com|muchohentai.com|3eyedraven.watch
 nettavisen.no##a > .background-na-commercial ~ *
 @@||cloudfront.net^$script,domain=ebaticalfel.com|fansmega.com|iedprivatedqu.com|best-links.org
 ||egrensis.cz/images/banner/
@@ -68966,7 +68963,6 @@ bestreamsports.org#%#//scriptlet("abort-current-inline-script", "document.create
 ||money.pl^$replace=/(aabv\d[\s\S]*?.=\(\)=>).===.(\,)/\$1{return}\$2/,script
 liverpoolfc.com###lfc_ads_article_pos_one
 game3rb.com##center > a[rel]
-olympustaff.com#%#//scriptlet('prevent-setTimeout', 'testAd')
 ||exosrv.com^$popup
 rockpapershotgun.com##.comments-container > .mpu-container
 healthline.com##.dlb__sticky-container--pagefair
@@ -78788,6 +78784,7 @@ vitest.dev##.VPDocAsideCarbonAds
 topvid.tv##.koukoku-section
 examword.com#%#//scriptlet('set-constant', 'check_pl_ad', 'undefined')
 rawstory.com##.bigcrunch-ad-unit:not(html,body,article)
+troypoint.com##.tp-vpn-banner
 bookriot.com##.random-content-pro-wrapper
 gazeta.pl###c2c-widget-hp:empty
 ||content.uplynk.com/api/v*/preplay/*.json$replace=/\{"boundaries": \[\{"[\s\S]*?"content_type": "ad"[\s\S]*?"ads": \{"breaks":[\s\S]*?"playURL":/{"playURL":/,domain=cwtv.com
@@ -79977,7 +79974,6 @@ nytimes.com,nytimesn7cgmftshazwhfgzm37qxb44r64ytbb2dj3x62d2lljsciiyd.onion###mkt
 idlixku.com#$#div[data-adblock-wall] { display: none !important; }
 @@||ad-cdn.bilgin.pro/app/ad-*.min.js$domain=medyafaresi.com
 insta-stories-viewer.com#?#.context__caption > .context__title:contains(/^Advertising$/)
-olympustaff.com#@#.ad-slot
 imore.com##a[href^="https://www.amazon.com/b?"]
 duolingo.com#?#section > div:has(> div > div[class] > div[class] > ins.adsbygoogle)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=puressh.net|iptvbin.com|htnovo.net|frendz4m.org|codenova-center.web.app|rivanimation.com|elbierzodigital.com|uploadrar.com|vknsorgula.net|safelink.asia
@@ -81431,6 +81427,7 @@ thefintechtimes.com##.penci-widget-sidebar
 timesofindia.indiatimes.com##.wrapperclearfix > div[class] > div[class]:not([id]) > div[data-translate-id="cw"]:has(> div:is(div[id^="div-gpt-ad"], .taboolaBtmVsAd))
 glitched.online#?#.widgettitle:contains(SPONSORED):upward([id^="text-"])
 pornjam.com##.right-player-43
+||eskimi.com^$third-party
 ##.homepage-ad-module
 marktplaats.nl#@##adsense-bottom
 /banner-ads-rotator/*$script,stylesheet
@@ -92479,6 +92476,7 @@ thedailybeast.com##aside > div[style*="min-height:600px"][style*="min-width:300p
 allegro.pl##div[data-box-name*="TopHeaderExpand"][data-prototype-id="allegro.expandableAdvertisement"]
 miniwebtool.com##div[id$="banner"]
 @@||pagead2.googlesyndication.com/pagead/js/*/show_ads_impl_with_ama_fy2021.js$domain=b2bhint.com
+routinehub.co##.rh-ad-slot
 ||masterreviews.org^$document
 ||crcdn.org^$image,domain=uiil.ink
 ##.adwrapper1
@@ -93150,6 +93148,7 @@ primevideo.com,amazon.co.uk,amazon.de,amazon.co.jp,amazon.com#%#((e,t)=>{const n
 torrentinvites.net##.focus-ad
 redtube.com###popsByTrafficJunky
 @@||memexcomputer.it^$generichide
+facebook.com,facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion#%#(()=>{const e="SPONSORED",t="SponsoredData",r="AdsSideFeedUnit",n=["sponsored_data","th_dat_spo","qrz_ctx_seg","pso_tad_rens"],o="MarketplaceFeedAdStory",a=new WeakMap,i=[e,t,r,...n],s=[t,o,...n],p=window.String.prototype.split,l=window.String.prototype.trim,c=new WeakMap,d=new WeakMap,y=new WeakSet,f=(e,t,r=Proxy)=>{const n=d.get(e)??Reflect.apply(window.Function.prototype.toString,e,[]),o=new r(e,t);return c.set(o,c.get(e)??e),d.set(o,n),o},u=(e,t)=>e?.length>300&&t.some(t=>e?.includes?.(t)),w=e=>u(e,i),h=e=>Boolean(e?.startsWith?.("{")&&e?.endsWith?.("}")||e?.startsWith?.("[")&&e?.endsWith?.("]")),g=e=>h(e)&&w(e),m=e=>{try{e.JSON.parse=f(e.JSON.parse,$,e.Proxy),e.String.prototype.split=f(e.String.prototype.split,ne,e.Proxy),e.String=f(e.String,ae,e.Proxy),e.String.prototype.constructor=e.String,e.Function.prototype.call=f(e.Function.prototype.call,me,e.Proxy),e.Function.prototype.toString=f(e.Function.prototype.toString,be,e.Proxy)}catch(e){}},_=e=>Boolean(e instanceof HTMLIFrameElement&&(""===e.src||e?.src?.startsWith("about:blank"))&&e.contentWindow),b=new Set(["append","prepend","before","after","insertNode","replaceWith","replaceChild","replaceChildren"]),{apply:S}={apply(e,t,r){const n=Reflect.apply(e,t,r);try{_(n)?m(n.contentWindow):b.has(e.name)&&r.forEach(e=>{_(e)&&m(e.contentWindow)})}catch(e){}return n}},A={apply:S};window.Node.prototype.appendChild=f(window.Node.prototype.appendChild,A),window.Node.prototype.insertBefore=f(window.Node.prototype.insertBefore,A),window.Node.prototype.replaceChild=f(window.Node.prototype.replaceChild,A),window.Element.prototype.append=f(window.Element.prototype.append,A),window.Element.prototype.prepend=f(window.Element.prototype.prepend,A),window.Element.prototype.replaceChildren=f(window.Element.prototype.replaceChildren,A),window.Element.prototype.replaceWith=f(window.Element.prototype.replaceWith,A),window.Element.prototype.before=f(window.Element.prototype.before,A),window.Element.prototype.after=f(window.Element.prototype.after,A),window.Element.prototype.insertAdjacentElement=f(window.Element.prototype.insertAdjacentElement,A),window.Range.prototype.insertNode=f(window.Range.prototype.insertNode,A),window.CharacterData.prototype.replaceWith=f(window.CharacterData.prototype.replaceWith,A);const x=["item_collection","ads"],v=["auxColumnUnits","sdieFede","gutterPanes","sideFeed"],E=e=>e?.__typename===r||x.some(t=>{const r=e?.[t]?.nodes;return Array.isArray(r)&&r.some(e=>e?.sponsored_data?.ad_id)}),O=e=>Boolean(e)&&(Object.values(e).some(e=>e?.__typename===t)||n.some(t=>{const r=e[t];return r&&"object"==typeof r&&!Array.isArray(r)&&[r.ad_id,r.lbl_adv_iden].some(e=>"string"==typeof e&&e.length>0)})),j=(e,t)=>{if(!e||"object"!=typeof e||Array.isArray(e))return!1;const r=Object.keys(e);return r.length===t.length&&t.every(e=>r.includes(e))},B=e=>j(e,["node"])&&j(e.node,["s"])&&j(e.node.s,["__typename"])&&e.node.s.__typename===t,k=new Set(["h4","r2","b3","d2","x5","g8","c7","c7k","k2vq","vq7n"]),N=["p","z9","k4","w7","q8","n3","v6","j5","t8","m6",...k],P=/^(?=[a-z\d]{2,5}$)[a-z]+\d[a-z\d]*$/,q=["data","edges","require","extensions","__bbox"],W=e=>{const t=Array.isArray(e)&&1===e.length?e[0]:e;if(!t||"object"!=typeof t||Array.isArray(t))return!1;let r=N.find(e=>"string"==typeof t[e]);if(void 0===r){if(!Array.isArray(t.edges)||!Array.isArray(t.require))return!1;const e=Object.keys(t).filter(e=>!q.includes(e));if(1!==e.length||!P.test(e[0])||"string"!=typeof t[e[0]])return!1;r=e[0]}const n=["data","edges","require",r];if(Object.hasOwn(t,"extensions")){if(!(j(t.extensions,[])||j(t.extensions,["is_final"])&&!0===t.extensions.is_final))return!1;n.push("extensions")}if(Object.hasOwn(t,"__bbox")){if(!k.has(r)&&N.includes(r)||!j(t.extensions,["is_final"])||!0!==t.extensions.is_final||(o=t.__bbox,!(j(o,["result"])&&j(o.result,["data"])&&j(o.result.data,["node"])&&j(o.result.data.node,["s","th_dat_spo"])&&j(o.result.data.node.s,["__typename"])&&"CometStorySponsoredLabelStrategy"===o.result.data.node.s.__typename&&j(o.result.data.node.th_dat_spo,["s"])&&1===o.result.data.node.th_dat_spo.s)))return!1;n.push("__bbox")}var o;return j(t,n)&&B(t.data)&&Array.isArray(t.edges)&&1===t.edges.length&&B(t.edges[0])&&Array.isArray(t.require)&&1===t.require.length&&B(t.require[0])},R=(e,t,r,n)=>{if(!e||"object"!=typeof e||r<0)return!1;let o=!1;if(Array.isArray(e.nodes)){const t=e.nodes.filter(e=>!E(e));e.nodes.length-t.length>0&&(e.nodes=t,o=!0)}return Object.entries(e).forEach(([e,a])=>{o=R(a,`${t}.${e}`,r-1,n)||o}),o},F=(e,t=10)=>{const r=e?.data?.viewer,n=r??e?.[3]?.[1]?.__bbox?.result?.data?.viewer;if(!n)return!1;return R(n,r?"data.viewer":"item[3][1].__bbox.result.data.viewer",t,e)},C=(t,r=10,n=new WeakMap)=>{if(!t||"object"!=typeof t||r<0)return!1;const o=n.get(t);if(void 0!==o&&o>=r)return!1;if(n.set(t,r),W(t))return!1;let a=((t,r)=>{if(!t||"object"!=typeof t)return!1;let n=!1;try{if(r){Array.isArray(t.require?.[0]?.[3]?.[0]?.__bbox?.require)&&t.require[0][3][0].__bbox.require.forEach(t=>{t[3]?.[1]?.__bbox?.result?.data?.category===e&&(delete t[3][1].__bbox.result.data.node,n=!0),O(t[3]?.[1]?.__bbox?.result?.data?.node)&&(delete t[3][1].__bbox.result.data.node,n=!0),n=F(t)||n});const r=t.data?.viewer;if((v.some(e=>Array.isArray(r?.[e]?.nodes))||r&&"object"==typeof r&&Object.values(r).some(e=>Array.isArray(e?.nodes)&&e.nodes.some(E)))&&(n=F(t)||n),Array.isArray(t.data?.viewer?.news_feed?.edges)){const r=t.data.viewer.news_feed.edges.length;t.data.viewer.news_feed.edges=t.data.viewer.news_feed.edges.filter(t=>!O(t.node)&&t.category!==e),n=n||t.data.viewer.news_feed.edges.length!==r}O(t.data?.node)&&(delete t.data.node,n=!0),t.data?.category===e&&(delete t.data.node,n=!0)}}catch(e){}return n})(t,!0);return 0===r||Object.values(t).forEach(e=>{a=C(e,r-1,n)||a}),a},J=(e,t)=>{try{const r="string"==typeof t;if(r&&!w(t))return e;if(W(e))return e;if(!r&&!w(JSON.stringify(e)))return e;C(e)&&e&&"object"==typeof e&&y.add(e)}catch(e){}return e},{apply:M}={apply(e,t,r){te();const n=Reflect.apply(e,t,r);return J(n,r[0])}},$={apply:M};window.JSON.parse=f(window.JSON.parse,$);const z=new WeakMap,L=(e,t,r,n,o)=>{if(!e||"object"!=typeof e&&"function"!=typeof e)return;let i=z.get(e);i||(i=[...t],Object.keys(e).forEach(t=>{const r=Object.getOwnPropertyDescriptor(e,t)?.value;!i.includes(t)&&("function"==typeof r||null!==r&&"object"==typeof r)&&n(e,r,t)&&i.push(t)}),z.set(e,i));let s=a.get(e);if(!i.some(t=>"function"==typeof e[t]&&!c.has(e[t])&&(s?.get(t)??0)<10))return;s||(s=new Map,a.set(e,s));const p=new Map;[[o,z.get(o)],[e,i]].forEach(([e,t])=>{t?.forEach(t=>{const r=e[t];"function"==typeof r&&c.has(r)&&p.set(c.get(r),r)})}),i.forEach(t=>{const n=e[t],o=s.get(t)??0;if("function"!=typeof n||c.has(n)||o>=10)return;s.set(t,o+1);let a=p.get(n);if(!a){const{apply:e}={apply(e,t,n){const o=Reflect.apply(e,t,n);return r?J(o,n[0]):J(o)}};a=f(n,{apply:e}),p.set(n,a)}e[t]=a})},D=["parse","parseText","readText","fromText","fromSource","fromChunk","fromBlock","fromSlice","fromPiece","fromSection","fromSegment","fromExcerpt","fromFragment","fromScrap","fromSliver","fromMorsel","fromCrumb","fromSpeck","fromShard","peelShard"],T=["ghlParseServerJSPayload","readBootPayload","decodeBootScript","hydrateBootData","inflateBootPayload","expandBootPayload","unpackBootPayload","openBootPayload","loadBootPayload","readBootState","readBootRecord","readBootEntry","takeBootFrame","grabBootSlice","pullBootChunk","peelBootLayer","skimBootBatch","siftBootBundle","sortBootBin","bootLaneRack"],H=/^from[A-Z]/,U=e=>{try{return d.get(e)??Reflect.apply(window.Function.prototype.toString,e,[])}catch{return}},G=(e,t,r)=>{z.get(t)?.forEach(n=>{const o=t[n];null!==o&&"object"==typeof o&&(L(o,[],!1,()=>!0,e),r>1&&G(e,o,r-1))})},I=[[["json5"],e=>L(e,D,!0,(e,t,r)=>t===e.parse||t===c.get(e.parse)||"function"==typeof t&&(H.test(r)||((e,t)=>{const r=U(t);return void 0!==r&&D.some(t=>{const n=e[t];return"function"==typeof n&&n!==e.parse&&c.get(n)!==e.parse&&U(n)===r})})(e,t)))],[["GHLServerJSParse"],e=>{L(e,T,!1,()=>!0),G(e,e,3)}]],Z=e=>{Array.isArray(e)&&I.forEach(t=>{e.some(e=>e?.[1]===t[1])||e.push(t)})};let K=null,Q=!1,V=!1;const X=new Map,Y=I.map(([[e],t])=>r=>{X.set(e,r),t(r)}),ee=()=>{if(!Q&&"function"==typeof window.require){Q=!0;const e=window.require("ifRequired");"function"==typeof e&&(K=e)}return K},te=()=>{if(!V)try{for(let e=0;e<I.length;e+=1){const[[t],r]=I[e],n=X.get(t);if(void 0===n){if(null===ee())return;K(t,Y[e])}else r(n)}}catch(e){V=!0}},{apply:re}={apply(e,t,r){let n;te();try{if(h(t),g(t)){const e=JSON.parse(t);y.has(e)&&(n=JSON.stringify(e))}}catch(e){}return Reflect.apply(e,n??t,r)}},ne={apply:re};window.String.prototype.split=f(window.String.prototype.split,ne),window.String.prototype.substring=f(window.String.prototype.substring,ne);const{apply:oe}={apply(e,t,r){te();const n=Reflect.apply(e,t,r);try{if(g(n)){const e=JSON.parse(n);if(y.has(e)){return JSON.stringify(e)}}}catch(e){}return n}},ae={apply:oe};window.String=f(window.String,ae),window.String.prototype.constructor=window.String;const ie=new Map,se=/^[\t\r\n \v\f\u00a0\u1680\u2000-\u200b\u2028\u2029\u202f\u205f\u2060\u3000\ufeff]*[\v\f\u00a0\u1680\u2000-\u200b\u2028\u2029\u202f\u205f\u2060\u3000\ufeff][\t\r\n ]*/,pe=/^(?:[\t\r\n ]*(?:\/\/[^\r\n]*(?:\r\n?|\n)|\/\*[\s\S]*?\*\/))+/,le=/"(?:[^"\\]|\\[\s\S])*"|((?:(?:\/\*[\s\S]*?\*\/|\/\/[^\r\n]*(?:\r\n?|\n|$))[\t\r\n ]*)+)/g,ce=/^[\t\r\n ]*(?:\[[\t\r\n ]*)?\{[\t\r\n ]*"(?:[^"\\]|\\.)*"[\t\r\n ]*:/,de=/^[\t\r\n ]*(?:\[[\t\r\n ]*)?\{[\t\r\n ]*"(?:[^"\\]|\\.)*"[\t\r\n ]*:[\t\r\n ]*(?:"(?:[^"\\]|\\.)*"|[[{]|true|false|null|-?[\d.eE+-]+)/,ye=/^[\t\r\n ]*(?:\[[\t\r\n ]*)?\{[\t\r\n ]*"(?:[^"\\]|\\.)*"[\t\r\n ]*:[\t\r\n ]*(?:"(?:[^"\\]|\\.)*"|[[{]|true|false|null|-?[\d.eE+-]+)[\t\r\n ]*(?:"(?:[^"\\]|\\.)*"[\t\r\n ]*:|[,[{\]}])/,fe=e=>{const t=ie.get(e);if(void 0!==t)return t;let r=e;try{const t=w(e);let n,o="";do{const t=e.slice(o.length);n=t.match(se)?.[0]||t.match(pe)?.[0]||"",o+=n}while(""!==n);const a=e.slice(o.length);let i=a,s="";if(t&&(/\*\/[\t\r\n ]*$/.test(a)||/(?:\r\n?|\n)[\t ]*\/\/[^\r\n]*(?:[\r\n][\t ]*)*$/.test(a)))for(const e of a.matchAll(le))if(e[1]&&e.index+e[0].length===a.length){const t=a.slice(0,e.index).search(/[\t\r\n ]*$/);i=a.slice(0,t),s=a.slice(t);break}const p=Reflect.apply(l,i,[]);if(h(p)&&t){const e=p.slice(1).match(pe)?.[0]??"";let t=""===e?i:i.replace(e,"");const n=t.match(ce)?.[0]??"",a=""===n?"":t.slice(n.length).match(pe)?.[0]??"";""!==a&&(t=n+t.slice(n.length+a.length));const l=t.match(de)?.[0]??"",c=""===l?"":t.slice(l.length).match(pe)?.[0]??"";""!==c&&(t=l+" "+t.slice(l.length+c.length));const d=t.match(ye)?.[0]??"",f=""===d?"":t.slice(d.length).match(pe)?.[0]??"";""!==f&&(t=d+" "+t.slice(d.length+f.length));let u="";if(t.includes("/*")||t.includes("//"))for(const e of t.matchAll(le))if(e[1]&&/^[\]}][\t\r\n ]*$/.test(t.slice(e.index+e[0].length))){u=e[1],t=t.slice(0,e.index)+" "+t.slice(e.index+u.length);break}const w=JSON.parse(t);if(y.has(w)){let t=JSON.stringify(w);""!==f&&(t=t.replace(ye,e=>e+f)),""!==c&&(t=t.replace(de,e=>e+c)),""!==a&&(t=t.replace(ce,e=>e+a)),""!==u&&(t=t.slice(0,-1)+u+t.slice(-1)),r=o+t[0]+e+t.slice(1)+s}}}catch(e){}return((e,t)=>{if(ie.size>=2){const e=ie.keys().next().value;ie.delete(e)}return ie.set(e,t),t})(e,r)},{apply:ue}={apply(e,t,r){let n=t;try{"string"==typeof t&&t.length>300&&(n=fe(t))}catch(e){}return Reflect.apply(e,n,r)}},we={apply:ue};window.String.prototype.charAt=f(window.String.prototype.charAt,we);const he=e=>{const t=e?.data?.viewer?.marketplace_feed_stories;if(!Array.isArray(t?.edges))return!1;const r=t.edges.filter(e=>!(e=>{const t=e?.__typename;return"string"==typeof t&&t.includes(o)})(e?.node));return r.length!==t.edges.length&&(t.edges=r,!0)},{apply:ge}={apply(e,t,r){const n=r[2]?.[0];if(u(n,s))try{const e=(e=>{let t=!1;const r=Reflect.apply(p,e,[/\r?\n|\r/]).map(e=>{if(""===e.trim())return e;let r;try{r=JSON.parse(e)}catch{return e}const n=y.has(r),o=he(r);return n||o?(t=!0,JSON.stringify(r)):e});return t?r.join("\r\n"):e})(n);if(e!==n){const t=r[2].slice();t[0]=e,r[2]=t}}catch(e){}return Reflect.apply(e,t,r)}},me={apply:ge};window.Function.prototype.call=f(window.Function.prototype.call,me);const{apply:_e}={apply:(e,t,r)=>d.has(t)?d.get(t):Reflect.apply(e,t,r)},be={apply:_e};window.Function.prototype.toString=f(window.Function.prototype.toString,be),(()=>{const e=window.__rl_stub;if("function"==typeof window.requireLazy&&!Array.isArray(e))return void I.forEach(([e,t])=>{window.requireLazy(e,t)});let t=Array.isArray(e)?e:[];Z(t);try{Object.defineProperty(window,"__rl_stub",{configurable:!0,enumerable:!0,get:()=>t,set(e){t=e,Z(e)}})}catch(e){window.__rl_stub=t}})()})();
 ##.ads-row
 telepolis.pl##.banner--no-placeholder
 hide.cx##.ContainerAreaTopHorizontal
@@ -95574,6 +95573,7 @@ tmail.gg##.img-box > a[target="_blank"] > img
 ##.center_inline_ad
 ||adsafeprotected.com/vans-adapter-google-ima.js$script,redirect=noopjs,domain=sportbible.com
 wunderground.com##.pane-wu-fullscreenweather-ad-box-atf
+||tpc.googlesyndication.com/sodar/sodar2.js$xmlhttprequest,redirect=noopjs,domain=zeta-ai.io
 chubbyporn.com##.twocolumns > .aside
 24h.com.vn##section[id^="ADS_"][id$="s_container"]
 burnerapp.com##.exit__overlay
@@ -98024,7 +98024,6 @@ paraphrasing-tool.com#%#//scriptlet("abort-current-inline-script", "angular", "/
 7mmtv.*#%#//scriptlet('abort-on-property-read', 'doOpen')
 @@||webzjcaptcha.reg.*.com/api/$stealth=referrer,domain=passport.youdao.com
 mrskin.com##.sk-wallpaper-top-container
-olympustaff.com#%#//scriptlet('prevent-window-open', '_blank')
 searchenginejournal.com###summita-wrap
 ||datacheap.io/vue.min.js
 ||js.wpnsrv.com/pn.php
@@ -98795,6 +98794,7 @@ ofreok.online,ka3boly.site,safary.site,shabory.site,marshoush.site,gameflare.cam
 ||cryptowin.io/aads-
 ##.ad-primary-sidebar
 ##.sponsorArea
+||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,redirect=noopjs,domain=zeta-ai.io
 ##.ad_130x90
 ##.dfp-panel
 @@||imasdk.googleapis.com/js/sdkloader/ima3.js$domain=pokemon-project.com
@@ -100176,6 +100176,7 @@ chess.com##div[id^="medium-rectangle-"][id*="tf-ad"]
 @@||file-upload.net/include/adserver.js
 ||sat-universe.com/wos3.gif
 ##.middleAdWrapper
+fareeqx.com,olympustaff.com#%#//scriptlet('prevent-setTimeout', 'testAd')
 iceporn.net#%#//scriptlet('remove-node-text', 'script', 'TRAFF_TARGETS')
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=noopjs,important,domain=populistpress.com|canadafreepress.com|thelibertydaily.com|writerscafe.org|populist.press|welovetrump.com|grammarist.com|protrumpnews.com|gamersheroes.com|letocard.fr|100percentfedup.com|thepalmierireport.com|kresy.pl|beforeitsnews.com|thepatriotjournal.com|phoenixnewtimes.com|thepoke.co.uk|comicallyincorrect.com|thegatewaypundit.com|toptenz.net
 keyguardian.org#%#//scriptlet('prevent-fetch', 'www3.doubleclick.net')
@@ -100400,6 +100401,7 @@ armorgames.com##.ad-large-leaderboard-90
 ###advertBox
 axar.az##.smartbee-adv
 gamepur.com##body .proper-ad-unit:not(#style_important)
+@@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/m*/pubads_impl.js$script,domain=zeta-ai.io
 ##.advertorialitem
 @@||onlinetyping.org/detroitchicago/cmbdv2.js
 ##.ad-wireframe-wrapper
@@ -107435,6 +107437,7 @@ promptingguide.ai##div[style]:has(> a[href="https://serpapi.com/"])
 onworks.net,stream.offidocs.com#%#//scriptlet('prevent-fetch', '/ip-acl-all.php')
 ###insticator-container
 @@||pagead2.googlesyndication.com/pagead/show_ads.js$domain=scanner.thetimetube.com
+$script,third-party,denyallow=tvableon.me|mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|jwplayer.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com|ko-fi.com|wsimg.com|sharethis.com|utteranc.es|cloudflareinsights.com|tailwindcss.com|capo6play.com|jpg5.su|jpg6.su|tolstoycomments.com|code.iconify.design|alicdn.com|addtoany.com|waust.at|highcharts.com|workers.dev,_____,domain=5mio.org|furry34.com|animeidhentai.com|nhplayer.com|anime-odcinki.pl|multishows.top|flixcdn.cyou|moviesapi.to|willowmovies.com|fireflix.pages.dev|pornxbit.com|muchohentai.com|3eyedraven.watch|redflix.ac|vidstuck.cc|vidqueen.st|vidly.pro|playapi.cyou|player.cinezo.live|vidcore.io|vidbolt.st|vidy.st
 ||mbvlmz.com^$document
 xgp.pl##.entry-content > div[class$="-target"][style^="margin-left: auto; margin-right: auto; text-align: center;"]
 bongda.com.vn##.adv
@@ -109713,7 +109716,6 @@ bravofly.com##[class^="cmp_sponsoredLinks"]
 ###adx_ad
 wikidll.com#?#.col-sm-8.mb-sm-3 > div[class]:has(~ .banner):contains(/Outbyte|unlimited number of scans/)
 gofile.io#$#body.modal-open { overflow: auto !important; }
-zeta-ai.io#%#//scriptlet('prevent-element-src-loading', 'script', 'securepubads.g.doubleclick.net/tag/js/gpt.js')
 aboutarthritis.net##a[onclick^="handleHoneyClick"]
 /jquery.lazyload-ad.js
 luchaonline.com,onworks.net,unitystr.com,azrotv.com,uptoplay.net##.adbn-wrap
@@ -110713,6 +110715,7 @@ nordot.app##.main__ad
 webcamsbabe.com#%#//scriptlet("set-constant", "bcs_popup_show_bongacams_pop", "true")
 ###adsMobileFixed
 ||playtem.com^$third-party
+fareeqx.com,olympustaff.com#@#.ad-slot
 ||omgt3.com^$document
 ###rh-ad
 bestbuy.com##div[data-action-name="ad_hp_sbb"]
